@@ -1,0 +1,5 @@
+module_id,title,description,skill_level,estimated_duration_minutes,content_type,prerequisites,is_certification_mandatory
+TRN_101,Electrical Safety Fundamentals,Covers basic electrical safety procedures, PPE, and hazard identification.,Beginner,60,Video & Quiz,,true
+TRN_201,Diagnosing Transformer Faults,Advanced module on identifying and resolving common transformer issues.,Intermediate,120,Simulation & Assessment,TRN_101,true
+TRN_102,Fiber Optic Basics,Introduction to fiber optic technology and basic troubleshooting.,Beginner,90,Video & Quiz,,true
+TRN_202,Advanced Fiber Repairs,Hands-on training for fiber splicing and OTDR usage.,Intermediate,180,Simulation & Assessment,TRN_102,true

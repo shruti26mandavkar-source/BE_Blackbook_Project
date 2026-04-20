@@ -1,0 +1,4 @@
+simulation_id,title,linked_fault_id,description,target_completion_time_seconds
+SIM_001,Transformer Overheating Fault Finding,FLT_001,"A step-by-step simulation to diagnose and resolve an overheating transformer.",600
+SIM_002,Smart Meter Troubleshooting,FLT_002,"Interactive simulation for diagnosing smart meter display issues.",300
+SIM_003,Fiber Optic Repair Procedure,FLT_003,"Step-by-step guide for locating and repairing fiber optic breaks.",900

@@ -1,0 +1,6 @@
+metric_id,name,value,unit,timestamp,dimension_region,dimension_category
+METRIC_001,Technician Success Rate,78.5,percent,2025-01-19T00:00:00Z,West,
+METRIC_002,Most Frequent Fault,Smart Meter Display Blank,string,2025-01-19T00:00:00Z,,Metering
+METRIC_003,Average Resolution Time,45,minutes,2025-01-19T00:00:00Z,Central,
+METRIC_004,Training Completion Rate,65.2,percent,2025-01-19T00:00:00Z,South,
+METRIC_005,Customer Satisfaction Score,4.2,out_of_5,2025-01-19T00:00:00Z,North,

@@ -1,0 +1,268 @@
+[
+  {
+    "problem_statement": "Industrial motor overheating",
+    "category": "Mechanical",
+    "solution": "Check ventilation, bearings, and load. Clean dust and lubricate bearings.",
+    "steps": [
+      "1. Disconnect power and lock out/tag out",
+      "2. Inspect ventilation slots for dust blockage - clean thoroughly",
+      "3. Check bearings for wear/noise - lubricate per manufacturer specs",
+      "4. Measure voltage and current - verify within nameplate ratings",
+      "5. Verify motor load not exceeding 80% capacity",
+      "6. Test and restart motor, monitor temperature"
+    ],
+    "tags": ["motor", "overheat", "bearing", "ventilation", "dust"]
+  },
+  {
+    "problem_statement": "Three phase motor not starting",
+    "category": "Electrical",
+    "solution": "Verify power supply, fuses, and winding continuity. Check rotation direction.",
+    "steps": [
+      "1. Confirm three phase power supply presence with multimeter",
+      "2. Check all fuses and breakers - replace blown ones",
+      "3. Test motor windings for continuity (should be balanced readings)",
+      "4. Verify correct rotation sequence (L1, L2, L3)",
+      "5. Inspect thermal overload protectors - reset if tripped",
+      "6. Megger insulation to ground - minimum 1 MOhm at 500V"
+    ],
+    "tags": ["motor", "not starting", "phase", "fuse", "winding"]
+  },
+  {
+    "problem_statement": "Air compressor not building pressure",
+    "category": "Mechanical",
+    "solution": "Inspect air leaks, check belts/pulleys, clean intake filter.",
+    "steps": [
+      "1. Listen for air leaks - apply soapy water to connections",
+      "2. Check safety valve - ensure proper operation",
+      "3. Inspect belts and pulleys for slippage/wear",
+      "4. Clean or replace air intake filter",
+      "5. Check unloader valve operation",
+      "6. Verify pressure switch cut-in/cut-out settings"
+    ],
+    "tags": ["compressor", "pressure", "leak", "belt", "filter"]
+  },
+  {
+    "problem_statement": "Circuit breaker tripping repeatedly",
+    "category": "Electrical",
+    "solution": "Identify overload or short circuit. Load test breaker and circuit.",
+    "steps": [
+      "1. Identify tripped breaker and reset once",
+      "2. Monitor for immediate trip - disconnect loads one by one",
+      "3. Measure current draw with clamp meter vs rating",
+      "4. Inspect wiring for shorts/grounds",
+      "5. Test breaker contacts for pitting/burn marks",
+      "6. Replace breaker if defective, stagger startup"
+    ],
+    "tags": ["breaker", "tripping", "overload", "short", "current"]
+  },
+  {
+    "problem_statement": "Pump cavitation noise",
+    "category": "Mechanical",
+    "solution": "Increase NPSH, clean strainers, check impeller clearance.",
+    "steps": [
+      "1. Listen for characteristic gravel/pinging sound at pump",
+      "2. Check suction strainer for blockage - clean thoroughly",
+      "3. Verify suction pipe size adequate (velocity <5 ft/s)",
+      "4. Check pump NPSH required vs available",
+      "5. Inspect impeller for damage/clearance",
+      "6. Prime pump completely if self-priming"
+    ],
+    "tags": ["pump", "cavitation", "suction", "strainer", "NPSH"]
+  },
+  {
+    "problem_statement": "Generator voltage unstable",
+    "category": "Electrical",
+    "solution": "Adjust AVR, check excitation, stabilize engine speed.",
+    "steps": [
+      "1. Measure output voltage fluctuation percentage",
+      "2. Verify engine speed governor stable (±1% RPM)",
+      "3. Check Automatic Voltage Regulator (AVR) adjustment",
+      "4. Inspect excitation wiring/connections",
+      "5. Test voltage sensing leads (L1-L2-L3)",
+      "6. Load test generator to verify regulation"
+    ],
+    "tags": ["generator", "voltage", "AVR", "governor", "excitation"]
+  },
+  {
+    "problem_statement": "Conveyor belt slipping",
+    "category": "Mechanical",
+    "solution": "Adjust tension, clean pulley, check lagging condition.",
+    "steps": [
+      "1. Stop conveyor and lock out power",
+      "2. Check belt tension - adjust to manufacturer specs",
+      "3. Clean drive pulley surface of oil/contaminants",
+      "4. Inspect pulley lagging for wear/glazing",
+      "5. Verify motor sheave alignment",
+      "6. Check belt condition - replace if stretched/cracked"
+    ],
+    "tags": ["conveyor", "slip", "tension", "pulley", "lagging"]
+  },
+  {
+    "problem_statement": "Transformer overheating",
+    "category": "Electrical",
+    "solution": "Reduce load, improve ventilation, check connections.",
+    "steps": [
+      "1. Measure winding temperature vs ambient",
+      "2. Calculate load current vs KVA rating",
+      "3. Verify all cooling fans operational",
+      "4. Check termination connections for hot spots",
+      "5. Test oil level/quality if oil filled",
+      "6. Inspect bushing insulators for tracking"
+    ],
+    "tags": ["transformer", "overheat", "load", "ventilation", "connection"]
+  },
+  {
+    "problem_statement": "Hydraulic cylinder slow extension",
+    "category": "Mechanical",
+    "solution": "Check fluid level, filter condition, pump pressure.",
+    "steps": [
+      "1. Verify hydraulic reservoir fluid level/correct type",
+      "2. Check suction strainer/filter for blockage",
+      "3. Measure pump relief pressure vs specs",
+      "4. Inspect control valve spool operation",
+      "5. Check cylinder seals for internal bypass",
+      "6. Bleed air from hydraulic system"
+    ],
+    "tags": ["hydraulic", "cylinder", "slow", "fluid", "filter"]
+  },
+  {
+    "problem_statement": "PLC not communicating",
+    "category": "Electrical",
+    "solution": "Verify network cable, IP configuration, driver settings.",
+    "steps": [
+      "1. Check Ethernet cable connections all modules",
+      "2. Verify PLC IP address/configuration matches HMI",
+      "3. Ping PLC IP from PC - test network connectivity",
+      "4. Check PLC CPU status LEDs for communication",
+      "5. Verify driver/protocol settings in SCADA software",
+      "6. Update PLC firmware if communication module error"
+    ],
+    "tags": ["PLC", "communication", "ethernet", "IP", "driver"]
+  },
+  {
+    "problem_statement": "Elevator door not closing properly",
+    "category": "Mechanical",
+    "solution": "Adjust door interlock, clean safety edges, lubricate tracks.",
+    "steps": [
+      "1. Test door safety edge/reverse function",
+      "2. Clean door tracks and rollers",
+      "3. Adjust door alignment/interlock switch",
+      "4. Lubricate door operator mechanism",
+      "5. Check door operator clutch tension",
+      "6. Verify hoistway door bypass disabled"
+    ],
+    "tags": ["elevator", "door", "interlock", "safety", "track"]
+  },
+  {
+    "problem_statement": "Variable Frequency Drive fault F001",
+    "category": "Electrical",
+    "solution": "Check motor leads, ground fault, VFD parameter reset.",
+    "steps": [
+      "1. Power down VFD and motor completely",
+      "2. Check motor power cables for damage/shorts",
+      "3. Measure motor insulation to ground (>5 MOhm)",
+      "4. Reset VFD fault history/parameters to default",
+      "5. Verify input power voltage balance (±3%)",
+      "6. Test VFD output to motor with no load"
+    ],
+    "tags": ["VFD", "fault", "ground", "motor", "parameter"]
+  },
+  {
+    "problem_statement": "Chiller low refrigerant pressure",
+    "category": "Mechanical",
+    "solution": "Leak test, evacuate, recharge to proper superheat.",
+    "steps": [
+      "1. Verify suction pressure vs saturation temp",
+      "2. Check for oil loss indicating refrigerant leak",
+      "3. Pressurize system with nitrogen - leak test",
+      "4. Evacuate to <500 microns with vacuum pump",
+      "5. Weigh in correct refrigerant charge",
+      "6. Verify superheat 8-12°F at evaporator"
+    ],
+    "tags": ["chiller", "refrigerant", "leak", "superheat", "vacuum"]
+  },
+  {
+    "problem_statement": "Fire alarm panel trouble signal",
+    "category": "Electrical",
+    "solution": "Silence alarm, identify zone trouble, test devices.",
+    "steps": [
+      "1. Silence trouble tone at FACP",
+      "2. Read trouble message/zone identification",
+      "3. Test affected initiating devices (smoke detectors)",
+      "4. Check notification circuits for opens/shorted",
+      "5. Verify backup battery condition/charge",
+      "6. Document trouble and notify building management"
+    ],
+    "tags": ["fire alarm", "trouble", "zone", "battery", "detector"]
+  },
+  {
+    "problem_statement": "CNC machine spindle alarm 401",
+    "category": "Mechanical",
+    "solution": "Check air pressure, coolant level, spindle bearings.",
+    "steps": [
+      "1. Verify pneumatic air pressure to spindle (>80 PSI)",
+      "2. Check coolant level and filtration",
+      "3. Cycle spindle through full speed range",
+      "4. Listen for abnormal spindle bearing noise",
+      "5. Check spindle encoder coupling",
+      "6. Reference machine alarm manual for 401 specifics"
+    ],
+    "tags": ["CNC", "spindle", "alarm", "air", "coolant"]
+  },
+  {
+    "problem_statement": "UPS system on battery",
+    "category": "Electrical",
+    "solution": "Check commercial power, battery charger, rectifier.",
+    "steps": [
+      "1. Verify commercial AC input power present",
+      "2. Check UPS rectifier/charger fuse blown",
+      "3. Test battery charger output voltage",
+      "4. Check battery interconnection cables",
+      "5. Measure individual battery voltages",
+      "6. Load test UPS to verify battery runtime"
+    ],
+    "tags": ["UPS", "battery", "charger", "rectifier", "fuse"]
+  },
+  {
+    "problem_statement": "Boiler low water alarm",
+    "category": "Mechanical",
+    "solution": "Check feedwater supply, LWCO, makeup valve.",
+    "steps": [
+      "1. Verify low water cutoff (LWCO) test button",
+      "2. Check feedwater pump operation/pressure",
+      "3. Inspect makeup water supply valve position",
+      "4. Blow down LWCO per manufacturer procedure",
+      "5. Check water column/level controls",
+      "6. Verify no leaks causing low water level"
+    ],
+    "tags": ["boiler", "low water", "LWCO", "feedwater", "pump"]
+  },
+  {
+    "problem_statement": "Security system keypad not responding",
+    "category": "Electrical",
+    "solution": "Check power, wiring, panel communication.",
+    "steps": [
+      "1. Verify keypad power LEDs status",
+      "2. Check keypad ribbon cable connection",
+      "3. Test keypad zone at control panel",
+      "4. Measure voltage at keypad terminals",
+      "5. Check EOL resistor on keypad zone",
+      "6. Replace keypad if no communication"
+    ],
+    "tags": ["keypad", "security", "power", "wiring", "EOL"]
+  },
+  {
+    "problem_statement": "HVAC economizer damper stuck",
+    "category": "Mechanical",
+    "solution": "Lubricate linkages, check actuator, verify position feedback.",
+    "steps": [
+      "1. Command damper full open/full closed",
+      "2. Inspect damper linkages/bushings for binding",
+      "3. Lubricate all pivot points and bearings",
+      "4. Test damper actuator operation",
+      "5. Verify end switch feedback to controller",
+      "6. Manual override test and return to auto"
+    ],
+    "tags": ["economizer", "damper", "actuator", "linkage", "feedback"]
+  }
+]

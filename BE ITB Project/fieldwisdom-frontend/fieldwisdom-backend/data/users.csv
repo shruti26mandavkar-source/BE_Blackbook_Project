@@ -1,0 +1,8 @@
+user_id,name,role,email,phone,specialization,years_of_experience,language_preference,department,training_level
+CLIENT001,John Smith,client,john.smith@clientcorp.com,+1 555-0101,,,,"English",Client Services,
+JUNIOR001,Amit Kumar,junior_technician,amit.kumar@utilitycorp.com,+91 9876543211,"Basic Electrical",1,"Hindi, English",,Beginner
+EXP001,Ramesh Patil,technician_expert,ramesh.patil@utilitycorp.com,+91 9876543210,"Transformers, Switchgear",25,"English, Marathi, Hindi",,
+TECH001,Ankit Sharma,technician,ankit.sharma@utilitycorp.com,+91 9123456780,"LV Lines, Metering",3,"Hindi, English",,Intermediate
+MGR001,Priya Singh,manager,priya.singh@utilitycorp.com,+91 9765432109,,,,"Field Operations West",
+TECH002,Sneha Desai,technician,sneha.desai@utilitycorp.com,+91 9555567890,"Fiber Optics, Router Configuration",2,"Marathi, English",,Beginner
+EXP002,Arun Kumar,technician_expert,arun.kumar@telecom.com,+91 9444478901,"Fiber Networks, 5G Equipment",18,"English, Tamil, Hindi",,

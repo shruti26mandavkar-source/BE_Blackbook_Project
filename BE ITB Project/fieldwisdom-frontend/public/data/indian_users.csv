@@ -1,0 +1,28 @@
+user_id,name,role,email,phone,specialization,years_of_experience,language_preference,department,training_level
+CLIENT001,Rajesh Kumar,client,rajesh.kumar@clientcorp.com,+91 9876543210,,,,"Hindi, English",Client Services,
+CLIENT002,Priya Sharma,client,priya.sharma@clientcorp.com,+91 9876543211,,,,"Hindi, English",Client Services,
+CLIENT003,Amit Singh,client,amit.singh@clientcorp.com,+91 9876543212,,,,"Hindi, English",Client Services,
+CLIENT004,Sneha Patel,client,sneha.patel@clientcorp.com,+91 9876543213,,,,"Hindi, English",Client Services,
+CLIENT005,Vikram Joshi,client,vikram.joshi@clientcorp.com,+91 9876543214,,,,"Hindi, English",Client Services,
+JUNIOR001,Rahul Verma,junior_technician,rahul.verma@utilitycorp.com,+91 9876543215,"Basic Electrical",1,"Hindi, English",,Beginner
+JUNIOR002,Anjali Gupta,junior_technician,anjali.gupta@utilitycorp.com,+91 9876543216,"Basic Plumbing",1,"Hindi, English",,Beginner
+JUNIOR003,Karan Mehta,junior_technician,karan.mehta@utilitycorp.com,+91 9876543217,"Basic Carpentry",1,"Hindi, English",,Beginner
+EXP001,Suresh Reddy,technician_expert,suresh.reddy@utilitycorp.com,+91 9876543218,"Transformers, Switchgear",25,"English, Telugu, Hindi",,
+EXP002,Meera Iyer,technician_expert,meera.iyer@utilitycorp.com,+91 9876543219,"Fiber Networks, 5G Equipment",20,"English, Tamil, Hindi",,
+EXP003,Arjun Nair,technician_expert,arjun.nair@utilitycorp.com,+91 9876543220,"HVAC Systems",22,"English, Malayalam, Hindi",,
+TECH001,Ravi Kumar,technician,ravi.kumar@utilitycorp.com,+91 9876543221,"LV Lines, Metering",3,"Hindi, English",,Intermediate
+TECH002,Deepa Rao,technician,deepa.rao@utilitycorp.com,+91 9876543222,"Electrical Wiring",4,"Hindi, English",,Intermediate
+TECH003,Sanjay Das,technician,sanjay.das@utilitycorp.com,+91 9876543223,"Plumbing Repairs",5,"Hindi, English",,Intermediate
+TECH004,Kavita Jain,technician,kavita.jain@utilitycorp.com,+91 9876543224,"Appliance Repair",3,"Hindi, English",,Intermediate
+TECH005,Manoj Pandey,technician,manoj.pandey@utilitycorp.com,+91 9876543225,"Smart Home Setup",2,"Hindi, English",,Beginner
+MGR001,Sunita Chopra,manager,sunita.chopra@utilitycorp.com,+91 9876543226,,,,Field Operations West,
+MGR002,Rakesh Agarwal,manager,rakesh.agarwal@utilitycorp.com,+91 9876543227,,,,Field Operations East,
+MGR003,Poonam Saxena,manager,poonam.saxena@utilitycorp.com,+91 9876543228,,,,Technical Support,
+EXP004,Vinay Sharma,technician_expert,vinay.sharma@telecom.com,+91 9876543229,"Fiber Optics, Router Configuration",18,"English, Hindi",,
+EXP005,Neha Kapoor,technician_expert,neha.kapoor@telecom.com,+91 9876543230,"Network Security",15,"English, Hindi",,
+TECH006,Rohit Bansal,technician,rohit.bansal@telecom.com,+91 9876543231,"Cable Installation",4,"Hindi, English",,Intermediate
+TECH007,Swati Malhotra,technician,swati.malhotra@telecom.com,+91 9876543232,"Signal Testing",3,"Hindi, English",,Intermediate
+JUNIOR004,Aditya Ghosh,junior_technician,aditya.ghosh@utilitycorp.com,+91 9876543233,"Basic Networking",1,"Hindi, English",,Beginner
+JUNIOR005,Shreya Bose,junior_technician,shreya.bose@utilitycorp.com,+91 9876543234,"Basic HVAC",1,"Hindi, English",,Beginner
+CLIENT006,Nisha Tiwari,client,nisha.tiwari@clientcorp.com,+91 9876543235,,,,"Hindi, English",Client Services,
+CLIENT007,Dinesh Yadav,client,dinesh.yadav@clientcorp.com,+91 9876543236,,,,"Hindi, English",Client Services,

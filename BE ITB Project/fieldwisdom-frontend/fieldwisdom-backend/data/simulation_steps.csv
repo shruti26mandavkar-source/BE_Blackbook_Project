@@ -1,0 +1,6 @@
+simulation_id,step_id,instruction,correct_feedback,incorrect_feedback
+SIM_001,1,Listen for unusual humming sounds from the transformer.,Correct! A loud hum can indicate overloading or cooling issues.,Incorrect. The auditory cue is a primary indicator of this fault.
+SIM_001,2,Check the oil temperature gauge.,Good job. A reading above 95°C confirms overheating.,The temperature gauge is a critical diagnostic tool here.
+SIM_001,3,Inspect the radiator fins for blockage.,Excellent! Blocked fins are the most common cause.,Look for dust, debris or physical damage to the cooling fins.
+SIM_002,1,Check if the meter has power using a voltage tester.,Correct! Always verify power supply first.,Incorrect. Start with basic power verification.
+SIM_002,2,Inspect the display ribbon cable connection.,Good! A loose cable is the typical cause.,The internal ribbon cable often comes loose during installation.

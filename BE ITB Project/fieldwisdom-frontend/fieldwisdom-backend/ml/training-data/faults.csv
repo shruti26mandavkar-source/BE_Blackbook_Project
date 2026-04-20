@@ -1,0 +1,1255 @@
+description,category
+water leaking pipe faucet drip,plumbing
+tap not working water flow low,plumbing
+toilet not flushing drain blocked,plumbing
+lights not working power outage,electrical
+switch broken circuit tripped,electrical
+socket sparking wires exposed,electrical
+ac not cooling heating problem,hvac
+air conditioner noisy filter dirty,hvac
+heater not working thermostat issue,hvac
+wall crack foundation issue,structural
+door not closing window broken,structural
+roof leaking ceiling damage,structural
+refrigerator not cooling washing machine broken,appliance
+oven not heating microwave not working,appliance
+gas leak smoke detector beeping,safety
+carbon monoxide alarm fire hazard,safety
+broken window glass shattered,structural
+painting needed walls faded,general
+flooring damaged carpet stained,structural
+lighting fixture flickering bulb burnt,electrical
+dishwasher not draining water backup,appliance
+garbage disposal jammed motor issue,appliance
+ceiling fan wobbling balance problem,electrical
+gutter clogged leaves blocking,hvac
+sump pump failure basement flooding,plumbing
+hot water heater not heating element bad,hvac
+lock not working key stuck,structural
+pest infestation bugs in walls,general
+mold growth bathroom dampness,hvac
+internet not working router issue,electrical
+security system alarm false trigger,safety
+deck rotting wood damage,structural
+fence broken gate hinge loose,structural
+pool filter clogged pump struggling,hvac
+jacuzzi not heating element failure,hvac
+garage door opener remote not working,electrical
+attic insulation missing heat loss,hvac
+basement waterproofing cracks leaking,plumbing
+driveway cracks concrete damage,structural
+landscaping irrigation system broken,plumbing
+exterior painting peeling weather damage,general
+roof shingles missing wind damage,structural
+chimney creosote buildup fire risk,safety
+fireplace damper stuck smoke issue,hvac
+water softener not regenerating salt low,plumbing
+septic tank backup odor problem,plumbing
+well pump not working pressure low,plumbing
+electrical panel buzzing breaker issue,electrical
+surge protector fried outlet damaged,electrical
+doorbell not ringing wiring loose,electrical
+thermostat inaccurate temperature wrong,hvac
+furnace filter dirty airflow reduced,hvac
+ductwork leaking air loss,hvac
+crawl space moisture mold growth,hvac
+vapor barrier damaged humidity high,hvac
+window screens torn insect entry,structural
+storm door hinges loose alignment off,structural
+patio umbrella pole bent wind damage,structural
+outdoor lighting timer malfunction,electrical
+motion sensor light not activating,electrical
+intercom system static noise,electrical
+cable tv signal weak connection issue,electrical
+phone line dead wiring cut,electrical
+satellite dish misaligned signal loss,electrical
+smoke alarm low battery chirping,safety
+co detector beeping needs replacement,safety
+fire extinguisher expired needs refill,safety
+emergency exit sign not illuminated,electrical
+sprinkler system zone not working,valve stuck,plumbing
+lawn mower not starting battery dead,appliance
+snow blower carburetor issue,appliance
+pressure washer pump failure,appliance
+generator not starting fuel problem,appliance
+air compressor tank leak,appliance
+power tools cord frayed,electrical
+extension cord overheating,electrical
+battery charger not working,electrical
+inverter buzzing load issue,electrical
+solar panel shading reduced output,electrical
+wind turbine blade damage,electrical
+backup battery drained,electrical
+smart home hub offline connectivity,electrical
+voice assistant not responding,electrical
+security camera lens fogged,electrical
+baby monitor interference,electrical
+clock radio not setting time,electrical
+microwave turntable not spinning,appliance
+toaster oven element burnt,appliance
+blender motor overheating,appliance
+coffee maker leaking water,appliance
+food processor blade dull,appliance
+vacuum cleaner belt broken,appliance
+steam cleaner nozzle clogged,appliance
+iron soleplate scratched,appliance
+hair dryer fan noisy,appliance
+fan oscillating mechanism stuck,appliance
+humidifier filter moldy,appliance
+dehumidifier drain clogged,appliance
+air purifier carbon filter expired,appliance
+space heater thermostat failure,hvac
+radiator not heating valve closed,hvac
+baseboard heater switch broken,electrical
+ceiling fan light kit flickering,electrical
+chandelier crystals loose,electrical
+track lighting fixture burnt,electrical
+recessed lighting can loose,electrical
+under cabinet lighting transformer bad,electrical
+landscape lighting timer off,electrical
+holiday lights string outage,electrical
+string lights bulbs missing,electrical
+rope lights controller failure,electrical
+led strip adhesive failing,electrical
+neon sign transformer buzzing,electrical
+exit sign ballast failure,electrical
+fluorescent light ballast bad,electrical
+incandescent bulb frequent burnout,electrical
+halogen lamp filament break,electrical
+compact fluorescent starter issue,electrical
+led bulb driver failure,electrical
+smart bulb hub connection,electrical
+dimmable switch compatibility,electrical
+gfci outlet tripping,electrical
+arc fault breaker nuisance trip,electrical
+whole house surge protector failure,electrical
+power conditioner hum,electrical
+uninterruptible power supply beep,electrical
+voltage regulator overheating,electrical
+frequency converter noise,electrical
+phase converter imbalance,electrical
+motor starter contactor stuck,electrical
+variable frequency drive error,electrical
+servo motor encoder failure,electrical
+stepper motor skipping,electrical
+linear actuator jamming,electrical
+solenoid valve not activating,electrical
+relay clicking repeatedly,electrical
+contactor coil burnt,electrical
+timer switch not cycling,electrical
+photoelectric sensor dirty,electrical
+proximity sensor interference,electrical
+limit switch worn out,electrical
+pressure switch hysteresis,electrical
+temperature switch calibration,electrical
+flow switch debris,electrical
+level switch sticking,electrical
+speed switch vibration,electrical
+current transformer saturation,electrical
+potential transformer ratio,electrical
+instrument transformer burden,electrical
+power meter display blank,electrical
+energy monitor battery low,electrical
+smart meter communication,electrical
+submeter reading error,electrical
+kwh meter disk not turning,electrical
+demand meter reset issue,electrical
+power quality analyzer spike,electrical
+oscilloscope probe damaged,electrical
+multimeter battery dead,electrical
+clamp meter jaw worn,electrical
+voltage tester light dim,electrical
+continuity tester beep weak,electrical
+insulation resistance low,electrical
+earth ground resistance high,electrical
+loop impedance high,electrical
+rccb tripping sensitivity,electrical
+mcb tripping overload,electrical
+fuse blowing repeatedly,electrical
+breaker lockout tagout,electrical
+electrical panel labeling missing,electrical
+conduit bending radius,electrical
+cable tray support loose,electrical
+busbar connection loose,electrical
+terminal block corrosion,electrical
+wire nut loose,electrical
+crimp connector failure,electrical
+soldered joint cold,electrical
+welding machine arc instability,electrical
+plasma cutter torch wear,electrical
+tig welder tungsten contaminated,electrical
+mig welder wire feed,electrical
+stick welder electrode sticking,electrical
+flux core welder porosity,electrical
+gas welder torch clogged,electrical
+braze joint leak,electrical
+solder paste expired,electrical
+desoldering pump failure,electrical
+heat gun element burnt,electrical
+soldering iron tip oxidized,electrical
+multitool battery low,electrical
+drill chuck slipping,electrical
+hammer drill bit stuck,electrical
+impact driver torque setting,electrical
+screwdriver bit stripped,electrical
+nail gun jam,electrical
+stapler staple bend,electrical
+glue gun nozzle clogged,electrical
+caulking gun trigger stuck,electrical
+paint sprayer tip worn,electrical
+roller cover shedding,electrical
+brush bristles loose,electrical
+tape measure lock broken,electrical
+level bubble cracked,electrical
+square blade bent,electrical
+chalk line reel jammed,electrical
+plumb bob string frayed,electrical
+laser level battery low,electrical
+transit level adjustment,electrical
+theodolite tripod loose,electrical
+total station calibration,electrical
+gps receiver signal weak,electrical
+disto laser measure error,electrical
+caliper jaws worn,electrical
+micrometer spindle stuck,electrical
+dial indicator needle bent,electrical
+height gauge base chipped,electrical
+surface plate rust,electrical
+v block wear,electrical
+angle plate chipped,electrical
+parallel bars scratched,electrical
+feeler gauge bent,electrical
+thread gauge dull,electrical
+plug gauge tolerance,electrical
+ring gauge worn,electrical
+snap gauge spring weak,electrical
+bore gauge extension,electrical
+depth micrometer rod bent,electrical
+inside micrometer frame,electrical
+outside micrometer anvil,electrical
+vernier caliper scale,electrical
+digital caliper battery,electrical
+optical comparator lens,electrical
+profile projector bulb,electrical
+cmm probe worn,electrical
+scanner calibration,electrical
+3d printer nozzle clogged,electrical
+cnc machine spindle bearing,electrical
+lathe chuck loose,electrical
+mill table lock,electrical
+grinder wheel dressing,electrical
+bandsaw blade dull,electrical
+jointer fence alignment,electrical
+planer snipe,electrical
+router bit burnt,electrical
+sander belt tracking,electrical
+drill press chuck,electrical
+table saw alignment,electrical
+miter saw bevel,electrical
+circular saw blade,electrical
+reciprocating saw blade,electrical
+jigsaw blade bind,electrical
+scroll saw blade,electrical
+band saw tension,electrical
+chain saw chain dull,electrical
+hedge trimmer blade,electrical
+leaf blower impeller,electrical
+lawn mower blade,electrical
+tiller tine wear,electrical
+cultivator adjustment,electrical
+edger blade dull,electrical
+string trimmer line,electrical
+blower vac ratio,electrical
+pressure washer wand,electrical
+sprayer nozzle,electrical
+fogger tank leak,electrical
+duster wand clog,electrical
+spreader calibration,electrical
+aerator plug,electrical
+dethatcher blade,electrical
+seeder drop rate,electrical
+fertilizer spreader,electrical
+pesticide sprayer,electrical
+herbicide wand,electrical
+insecticide fogger,electrical
+fungicide mixer,electrical
+rodent trap spring,electrical
+glue trap adhesive,electrical
+bait station battery,electrical
+live trap door,electrical
+ultrasonic repellent,electrical
+light trap bulb,electrical
+pheromone trap lure,electrical
+barrier tape tear,electrical
+fence charger battery,electrical
+solar fence energizer,electrical
+livestock scale calibration,electrical
+feed bin auger,electrical
+water trough float,electrical
+milking machine pulsator,electrical
+incubator temperature,electrical
+brooder lamp,electrical
+coop door opener,electrical
+nest box hinge,electrical
+roost bar splinter,electrical
+run cover tear,electrical
+feeder lid stuck,electrical
+drinker nipple clog,electrical
+heater thermostat,electrical
+cooling fan belt,electrical
+ventilation damper,electrical
+curtain side motor,electrical
+feed line clog,electrical
+manure spreader,electrical
+hay baler knotter,electrical
+tractor pto,electrical
+combine header,electrical
+plow share wear,electrical
+disc harrow bearing,electrical
+cultivator shank,electrical
+planter seed tube,electrical
+sprayer boom,electrical
+wagon axle,electrical
+trailer hitch,electrical
+truck bed liner,electrical
+pickup tailgate,electrical
+suv roof rack,electrical
+car battery dead,electrical
+truck alternator,electrical
+van starter,electrical
+motorcycle spark plug,electrical
+atv carburetor,electrical
+snowmobile track,electrical
+boat motor impeller,electrical
+jetski pump,electrical
+rv converter,electrical
+camper awning,electrical
+trailer brake,electrical
+tow bar,electrical
+winch motor,electrical
+hoist limit switch,electrical
+crane boom,electrical
+forklift mast,electrical
+pallet jack wheel,electrical
+conveyor belt tracking,electrical
+roller conveyor jam,electrical
+belt conveyor splice,electrical
+screw conveyor flight,electrical
+bucket elevator chain,electrical
+pneumatic conveyor line,electrical
+vacuum conveyor filter,electrical
+auger conveyor tube,electrical
+drag conveyor paddle,electrical
+en masse conveyor,electrical
+vibratory conveyor spring,electrical
+magnetic conveyor belt,electrical
+overhead conveyor trolley,electrical
+monorail conveyor switch,electrical
+power and free conveyor,electrical
+skid conveyor roller,electrical
+tow conveyor chain,electrical
+cart on track conveyor,electrical
+vertical conveyor motor,electrical
+spiral conveyor wear,electrical
+inclined conveyor drive,electrical
+decline conveyor brake,electrical
+turntable conveyor bearing,electrical
+transfer conveyor alignment,electrical
+accumulation conveyor sensor,electrical
+sortation conveyor diverter,electrical
+merge conveyor speed,electrical
+divert conveyor actuator,electrical
+lane conveyor guide,electrical
+weigh conveyor scale,electrical
+count conveyor sensor,electrical
+reject conveyor pusher,electrical
+packaging conveyor sealer,electrical
+case conveyor packer,electrical
+pallet conveyor wrapper,electrical
+shrink wrap conveyor,electrical
+stretch wrap conveyor,electrical
+label conveyor applicator,electrical
+print conveyor coder,electrical
+inspection conveyor camera,electrical
+metal detector conveyor,electrical
+xray conveyor scanner,electrical
+checkweigher conveyor,electrical
+vision system conveyor,electrical
+robot conveyor interface,electrical
+agv conveyor navigation,electrical
+asrs conveyor lift,electrical
+carousel conveyor motor,electrical
+vertical lift module,electrical
+horizontal carousel,electrical
+mini load asrs,electrical
+unit load asrs,electrical
+deep lane asrs,electrical
+shuttle asrs,electrical
+crane asrs,electrical
+stacker crane,electrical
+order picker,electrical
+turret truck,electrical
+narrow aisle truck,electrical
+very narrow aisle,electrical
+articulated forklift,electrical
+side loader forklift,electrical
+rough terrain forklift,electrical
+container handler,electrical
+reach stacker,electrical
+straddle carrier,electrical
+top handler,electrical
+empty container handler,electrical
+yard truck,electrical
+terminal tractor,electrical
+tow tug,electrical
+burden carrier,electrical
+walkie stacker,electrical
+pallet truck,electrical
+walkie rider,electrical
+order picker truck,electrical
+stock picker,electrical
+man up order picker,electrical
+low level order picker,electrical
+high level order picker,electrical
+very high level,electrical
+turret order picker,electrical
+swing mast order picker,electrical
+double deep reach,electrical
+drive in rack,electrical
+drive through rack,electrical
+push back rack,electrical
+gravity flow rack,electrical
+pallet flow rack,electrical
+fifo flow rack,electrical
+lifo flow rack,electrical
+mobile rack,electrical
+cantilever rack,electrical
+carton flow rack,electrical
+boltless shelving,electrical
+industrial shelving,electrical
+heavy duty shelving,electrical
+medium duty shelving,electrical
+light duty shelving,electrical
+wire shelving,electrical
+plastic shelving,electrical
+steel shelving,electrical
+aluminum shelving,electrical
+adjustable shelving,electrical
+fixed shelving,electrical
+slotted angle shelving,electrical
+rivet shelving,electrical
+teardrop pallet rack,electrical
+structural pallet rack,electrical
+roll formed pallet rack,electrical
+clip on pallet rack,electrical
+welded pallet rack,electrical
+bolted pallet rack,electrical
+selective pallet rack,electrical
+double deep pallet rack,electrical
+narrow aisle pallet rack,electrical
+very narrow aisle pallet rack,electrical
+wide aisle pallet rack,electrical
+drive in pallet rack,electrical
+drive through pallet rack,electrical
+push back pallet rack,electrical
+pallet flow rack,electrical
+gravity roller conveyor,electrical
+powered roller conveyor,electrical
+belt conveyor,electrical
+chain conveyor,electrical
+slat conveyor,electrical
+apron conveyor,electrical
+flight conveyor,electrical
+scraper conveyor,electrical
+drag conveyor,electrical
+en masse conveyor,electrical
+bucket elevator,electrical
+screw conveyor,electrical
+pneumatic conveyor,electrical
+vacuum conveyor,electrical
+aero mechanical conveyor,electrical
+flexible screw conveyor,electrical
+vibratory conveyor,electrical
+magnetic conveyor,electrical
+overhead conveyor,electrical
+monorail conveyor,electrical
+power and free conveyor,electrical
+skid conveyor,electrical
+tow conveyor,electrical
+cart on track conveyor,electrical
+vertical conveyor,electrical
+spiral conveyor,electrical
+inclined conveyor,electrical
+decline conveyor,electrical
+turntable conveyor,electrical
+transfer conveyor,electrical
+accumulation conveyor,electrical
+sortation conveyor,electrical
+merge conveyor,electrical
+divert conveyor,electrical
+lane conveyor,electrical
+weigh conveyor,electrical
+count conveyor,electrical
+reject conveyor,electrical
+packaging conveyor,electrical
+case conveyor,electrical
+pallet conveyor,electrical
+shrink wrap conveyor,electrical
+stretch wrap conveyor,electrical
+label conveyor,electrical
+print conveyor,electrical
+inspection conveyor,electrical
+metal detector conveyor,electrical
+xray conveyor,electrical
+checkweigher conveyor,electrical
+vision system conveyor,electrical
+robot conveyor,electrical
+agv conveyor,electrical
+asrs conveyor,electrical
+carousel conveyor,electrical
+vertical lift module,electrical
+horizontal carousel,electrical
+mini load asrs,electrical
+unit load asrs,electrical
+deep lane asrs,electrical
+shuttle asrs,electrical
+crane asrs,electrical
+stacker crane,electrical
+order picker,electrical
+turret truck,electrical
+narrow aisle truck,electrical
+very narrow aisle,electrical
+articulated forklift,electrical
+side loader forklift,electrical
+rough terrain forklift,electrical
+container handler,electrical
+reach stacker,electrical
+straddle carrier,electrical
+top handler,electrical
+empty container handler,electrical
+yard truck,electrical
+terminal tractor,electrical
+tow tug,electrical
+burden carrier,electrical
+walkie stacker,electrical
+pallet truck,electrical
+walkie rider,electrical
+order picker truck,electrical
+stock picker,electrical
+man up order picker,electrical
+low level order picker,electrical
+high level order picker,electrical
+very high level,electrical
+turret order picker,electrical
+swing mast order picker,electrical
+double deep reach,electrical
+drive in rack,electrical
+drive through rack,electrical
+push back rack,electrical
+gravity flow rack,electrical
+pallet flow rack,electrical
+fifo flow rack,electrical
+lifo flow rack,electrical
+mobile rack,electrical
+cantilever rack,electrical
+carton flow rack,electrical
+boltless shelving,electrical
+industrial shelving,electrical
+heavy duty shelving,electrical
+medium duty shelving,electrical
+light duty shelving,electrical
+wire shelving,electrical
+plastic shelving,electrical
+steel shelving,electrical
+aluminum shelving,electrical
+adjustable shelving,electrical
+fixed shelving,electrical
+slotted angle shelving,electrical
+rivet shelving,electrical
+teardrop pallet rack,electrical
+structural pallet rack,electrical
+roll formed pallet rack,electrical
+clip on pallet rack,electrical
+welded pallet rack,electrical
+bolted pallet rack,electrical
+selective pallet rack,electrical
+double deep pallet rack,electrical
+narrow aisle pallet rack,electrical
+very narrow aisle pallet rack,electrical
+wide aisle pallet rack,electrical
+drive in pallet rack,electrical
+drive through pallet rack,electrical
+push back pallet rack,electrical
+pallet flow rack,electrical
+gravity roller conveyor,electrical
+powered roller conveyor,electrical
+belt conveyor,electrical
+chain conveyor,electrical
+slat conveyor,electrical
+apron conveyor,electrical
+flight conveyor,electrical
+scraper conveyor,electrical
+drag conveyor,electrical
+en masse conveyor,electrical
+bucket elevator,electrical
+screw conveyor,electrical
+pneumatic conveyor,electrical
+vacuum conveyor,electrical
+aero mechanical conveyor,electrical
+flexible screw conveyor,electrical
+vibratory conveyor,electrical
+magnetic conveyor,electrical
+overhead conveyor,electrical
+monorail conveyor,electrical
+power and free conveyor,electrical
+skid conveyor,electrical
+tow conveyor,electrical
+cart on track conveyor,electrical
+vertical conveyor,electrical
+spiral conveyor,electrical
+inclined conveyor,electrical
+decline conveyor,electrical
+turntable conveyor,electrical
+transfer conveyor,electrical
+accumulation conveyor,electrical
+sortation conveyor,electrical
+merge conveyor,electrical
+divert conveyor,electrical
+lane conveyor,electrical
+weigh conveyor,electrical
+count conveyor,electrical
+reject conveyor,electrical
+packaging conveyor,electrical
+case conveyor,electrical
+pallet conveyor,electrical
+shrink wrap conveyor,electrical
+stretch wrap conveyor,electrical
+label conveyor,electrical
+print conveyor,electrical
+inspection conveyor,electrical
+metal detector conveyor,electrical
+xray conveyor,electrical
+checkweigher conveyor,electrical
+vision system conveyor,electrical
+robot conveyor,electrical
+agv conveyor,electrical
+asrs conveyor,electrical
+carousel conveyor,electrical
+vertical lift module,electrical
+horizontal carousel,electrical
+mini load asrs,electrical
+unit load asrs,electrical
+deep lane asrs,electrical
+shuttle asrs,electrical
+crane asrs,electrical
+stacker crane,electrical
+order picker,electrical
+turret truck,electrical
+narrow aisle truck,electrical
+very narrow aisle,electrical
+articulated forklift,electrical
+side loader forklift,electrical
+rough terrain forklift,electrical
+container handler,electrical
+reach stacker,electrical
+straddle carrier,electrical
+top handler,electrical
+empty container handler,electrical
+yard truck,electrical
+terminal tractor,electrical
+tow tug,electrical
+burden carrier,electrical
+walkie stacker,electrical
+pallet truck,electrical
+walkie rider,electrical
+order picker truck,electrical
+stock picker,electrical
+man up order picker,electrical
+low level order picker,electrical
+high level order picker,electrical
+very high level,electrical
+turret order picker,electrical
+swing mast order picker,electrical
+double deep reach,electrical
+drive in rack,electrical
+drive through rack,electrical
+push back rack,electrical
+gravity flow rack,electrical
+pallet flow rack,electrical
+fifo flow rack,electrical
+lifo flow rack,electrical
+mobile rack,electrical
+cantilever rack,electrical
+carton flow rack,electrical
+boltless shelving,electrical
+industrial shelving,electrical
+heavy duty shelving,electrical
+medium duty shelving,electrical
+light duty shelving,electrical
+wire shelving,electrical
+plastic shelving,electrical
+steel shelving,electrical
+aluminum shelving,electrical
+adjustable shelving,electrical
+fixed shelving,electrical
+slotted angle shelving,electrical
+rivet shelving,electrical
+teardrop pallet rack,electrical
+structural pallet rack,electrical
+roll formed pallet rack,electrical
+clip on pallet rack,electrical
+welded pallet rack,electrical
+bolted pallet rack,electrical
+selective pallet rack,electrical
+double deep pallet rack,electrical
+narrow aisle pallet rack,electrical
+very narrow aisle pallet rack,electrical
+wide aisle pallet rack,electrical
+drive in pallet rack,electrical
+drive through pallet rack,electrical
+push back pallet rack,electrical
+pallet flow rack,electrical
+gravity roller conveyor,electrical
+powered roller conveyor,electrical
+belt conveyor,electrical
+chain conveyor,electrical
+slat conveyor,electrical
+apron conveyor,electrical
+flight conveyor,electrical
+scraper conveyor,electrical
+drag conveyor,electrical
+en masse conveyor,electrical
+bucket elevator,electrical
+screw conveyor,electrical
+pneumatic conveyor,electrical
+vacuum conveyor,electrical
+aero mechanical conveyor,electrical
+flexible screw conveyor,electrical
+vibratory conveyor,electrical
+magnetic conveyor,electrical
+overhead conveyor,electrical
+monorail conveyor,electrical
+power and free conveyor,electrical
+skid conveyor,electrical
+tow conveyor,electrical
+cart on track conveyor,electrical
+vertical conveyor,electrical
+spiral conveyor,electrical
+inclined conveyor,electrical
+decline conveyor,electrical
+turntable conveyor,electrical
+transfer conveyor,electrical
+accumulation conveyor,electrical
+sortation conveyor,electrical
+merge conveyor,electrical
+divert conveyor,electrical
+lane conveyor,electrical
+weigh conveyor,electrical
+count conveyor,electrical
+reject conveyor,electrical
+packaging conveyor,electrical
+case conveyor,electrical
+pallet conveyor,electrical
+shrink wrap conveyor,electrical
+stretch wrap conveyor,electrical
+label conveyor,electrical
+print conveyor,electrical
+inspection conveyor,electrical
+metal detector conveyor,electrical
+xray conveyor,electrical
+checkweigher conveyor,electrical
+vision system conveyor,electrical
+robot conveyor,electrical
+agv conveyor,electrical
+asrs conveyor,electrical
+carousel conveyor,electrical
+vertical lift module,electrical
+horizontal carousel,electrical
+mini load asrs,electrical
+unit load asrs,electrical
+deep lane asrs,electrical
+shuttle asrs,electrical
+crane asrs,electrical
+stacker crane,electrical
+order picker,electrical
+turret truck,electrical
+narrow aisle truck,electrical
+very narrow aisle,electrical
+articulated forklift,electrical
+side loader forklift,electrical
+rough terrain forklift,electrical
+container handler,electrical
+reach stacker,electrical
+straddle carrier,electrical
+top handler,electrical
+empty container handler,electrical
+yard truck,electrical
+terminal tractor,electrical
+tow tug,electrical
+burden carrier,electrical
+walkie stacker,electrical
+pallet truck,electrical
+walkie rider,electrical
+order picker truck,electrical
+stock picker,electrical
+man up order picker,electrical
+low level order picker,electrical
+high level order picker,electrical
+very high level,electrical
+turret order picker,electrical
+swing mast order picker,electrical
+double deep reach,electrical
+drive in rack,electrical
+drive through rack,electrical
+push back rack,electrical
+gravity flow rack,electrical
+pallet flow rack,electrical
+fifo flow rack,electrical
+lifo flow rack,electrical
+mobile rack,electrical
+cantilever rack,electrical
+carton flow rack,electrical
+boltless shelving,electrical
+industrial shelving,electrical
+heavy duty shelving,electrical
+medium duty shelving,electrical
+light duty shelving,electrical
+wire shelving,electrical
+plastic shelving,electrical
+steel shelving,electrical
+aluminum shelving,electrical
+adjustable shelving,electrical
+fixed shelving,electrical
+slotted angle shelving,electrical
+rivet shelving,electrical
+teardrop pallet rack,electrical
+structural pallet rack,electrical
+roll formed pallet rack,electrical
+clip on pallet rack,electrical
+welded pallet rack,electrical
+bolted pallet rack,electrical
+selective pallet rack,electrical
+double deep pallet rack,electrical
+narrow aisle pallet rack,electrical
+very narrow aisle pallet rack,electrical
+wide aisle pallet rack,electrical
+drive in pallet rack,electrical
+drive through pallet rack,electrical
+push back pallet rack,electrical
+pallet flow rack,electrical
+gravity roller conveyor,electrical
+powered roller conveyor,electrical
+belt conveyor,electrical
+chain conveyor,electrical
+slat conveyor,electrical
+apron conveyor,electrical
+flight conveyor,electrical
+scraper conveyor,electrical
+drag conveyor,electrical
+en masse conveyor,electrical
+bucket elevator,electrical
+screw conveyor,electrical
+pneumatic conveyor,electrical
+vacuum conveyor,electrical
+aero mechanical conveyor,electrical
+flexible screw conveyor,electrical
+vibratory conveyor,electrical
+magnetic conveyor,electrical
+overhead conveyor,electrical
+monorail conveyor,electrical
+power and free conveyor,electrical
+skid conveyor,electrical
+tow conveyor,electrical
+cart on track conveyor,electrical
+vertical conveyor,electrical
+spiral conveyor,electrical
+inclined conveyor,electrical
+decline conveyor,electrical
+turntable conveyor,electrical
+transfer conveyor,electrical
+accumulation conveyor,electrical
+sortation conveyor,electrical
+merge conveyor,electrical
+divert conveyor,electrical
+lane conveyor,electrical
+weigh conveyor,electrical
+count conveyor,electrical
+reject conveyor,electrical
+packaging conveyor,electrical
+case conveyor,electrical
+pallet conveyor,electrical
+shrink wrap conveyor,electrical
+stretch wrap conveyor,electrical
+label conveyor,electrical
+print conveyor,electrical
+inspection conveyor,electrical
+metal detector conveyor,electrical
+xray conveyor,electrical
+checkweigher conveyor,electrical
+vision system conveyor,electrical
+robot conveyor,electrical
+agv conveyor,electrical
+asrs conveyor,electrical
+carousel conveyor,electrical
+vertical lift module,electrical
+horizontal carousel,electrical
+mini load asrs,electrical
+unit load asrs,electrical
+deep lane asrs,electrical
+shuttle asrs,electrical
+crane asrs,electrical
+stacker crane,electrical
+order picker,electrical
+turret truck,electrical
+narrow aisle truck,electrical
+very narrow aisle,electrical
+articulated forklift,electrical
+side loader forklift,electrical
+rough terrain forklift,electrical
+container handler,electrical
+reach stacker,electrical
+straddle carrier,electrical
+top handler,electrical
+empty container handler,electrical
+yard truck,electrical
+terminal tractor,electrical
+tow tug,electrical
+burden carrier,electrical
+walkie stacker,electrical
+pallet truck,electrical
+walkie rider,electrical
+order picker truck,electrical
+stock picker,electrical
+man up order picker,electrical
+low level order picker,electrical
+high level order picker,electrical
+very high level,electrical
+turret order picker,electrical
+swing mast order picker,electrical
+double deep reach,electrical
+drive in rack,electrical
+drive through rack,electrical
+push back rack,electrical
+gravity flow rack,electrical
+pallet flow rack,electrical
+fifo flow rack,electrical
+lifo flow rack,electrical
+mobile rack,electrical
+cantilever rack,electrical
+carton flow rack,electrical
+boltless shelving,electrical
+industrial shelving,electrical
+heavy duty shelving,electrical
+medium duty shelving,electrical
+light duty shelving,electrical
+wire shelving,electrical
+plastic shelving,electrical
+steel shelving,electrical
+aluminum shelving,electrical
+adjustable shelving,electrical
+fixed shelving,electrical
+slotted angle shelving,electrical
+rivet shelving,electrical
+teardrop pallet rack,electrical
+structural pallet rack,electrical
+roll formed pallet rack,electrical
+clip on pallet rack,electrical
+welded pallet rack,electrical
+bolted pallet rack,electrical
+selective pallet rack,electrical
+double deep pallet rack,electrical
+narrow aisle pallet rack,electrical
+very narrow aisle pallet rack,electrical
+wide aisle pallet rack,electrical
+drive in pallet rack,electrical
+drive through pallet rack,electrical
+push back pallet rack,electrical
+pallet flow rack,electrical
+gravity roller conveyor,electrical
+powered roller conveyor,electrical
+belt conveyor,electrical
+chain conveyor,electrical
+slat conveyor,electrical
+apron conveyor,electrical
+flight conveyor,electrical
+scraper conveyor,electrical
+drag conveyor,electrical
+en masse conveyor,electrical
+bucket elevator,electrical
+screw conveyor,electrical
+pneumatic conveyor,electrical
+vacuum conveyor,electrical
+aero mechanical conveyor,electrical
+flexible screw conveyor,electrical
+vibratory conveyor,electrical
+magnetic conveyor,electrical
+overhead conveyor,electrical
+monorail conveyor,electrical
+power and free conveyor,electrical
+skid conveyor,electrical
+tow conveyor,electrical
+cart on track conveyor,electrical
+vertical conveyor,electrical
+spiral conveyor,electrical
+inclined conveyor,electrical
+decline conveyor,electrical
+turntable conveyor,electrical
+transfer conveyor,electrical
+accumulation conveyor,electrical
+sortation conveyor,electrical
+merge conveyor,electrical
+divert conveyor,electrical
+lane conveyor,electrical
+weigh conveyor,electrical
+count conveyor,electrical
+reject conveyor,electrical
+packaging conveyor,electrical
+case conveyor,electrical
+pallet conveyor,electrical
+shrink wrap conveyor,electrical
+stretch wrap conveyor,electrical
+label conveyor,electrical
+print conveyor,electrical
+inspection conveyor,electrical
+metal detector conveyor,electrical
+xray conveyor,electrical
+checkweigher conveyor,electrical
+vision system conveyor,electrical
+robot conveyor,electrical
+agv conveyor,electrical
+asrs conveyor,electrical
+carousel conveyor,electrical
+vertical lift module,electrical
+horizontal carousel,electrical
+mini load asrs,electrical
+unit load asrs,electrical
+deep lane asrs,electrical
+shuttle asrs,electrical
+crane asrs,electrical
+stacker crane,electrical
+order picker,electrical
+turret truck,electrical
+narrow aisle truck,electrical
+very narrow aisle,electrical
+articulated forklift,electrical
+side loader forklift,electrical
+rough terrain forklift,electrical
+container handler,electrical
+reach stacker,electrical
+straddle carrier,electrical
+top handler,electrical
+empty container handler,electrical
+yard truck,electrical
+terminal tractor,electrical
+tow tug,electrical
+burden carrier,electrical
+walkie stacker,electrical
+pallet truck,electrical
+walkie rider,electrical
+order picker truck,electrical
+stock picker,electrical
+man up order picker,electrical
+low level order picker,electrical
+high level order picker,electrical
+very high level,electrical
+turret order picker,electrical
+swing mast order picker,electrical
+double deep reach,electrical
+drive in rack,electrical
+drive through rack,electrical
+push back rack,electrical
+gravity flow rack,electrical
+pallet flow rack,electrical
+fifo flow rack,electrical
+lifo flow rack,electrical
+mobile rack,electrical
+cantilever rack,electrical
+carton flow rack,electrical
+boltless shelving,electrical
+industrial shelving,electrical
+heavy duty shelving,electrical
+medium duty shelving,electrical
+light duty shelving,electrical
+wire shelving,electrical
+plastic shelving,electrical
+steel shelving,electrical
+aluminum shelving,electrical
+adjustable shelving,electrical
+fixed shelving,electrical
+slotted angle shelving,electrical
+rivet shelving,electrical
+teardrop pallet rack,electrical
+structural pallet rack,electrical
+roll formed pallet rack,electrical
+clip on pallet rack,electrical
+welded pallet rack,electrical
+bolted pallet rack,electrical
+selective pallet rack,electrical
+double deep pallet rack,electrical
+narrow aisle pallet rack,electrical
+very narrow aisle pallet rack,electrical
+wide aisle pallet rack,electrical
+drive in pallet rack,electrical
+drive through pallet rack,electrical
+push back pallet rack,electrical
+pallet flow rack,electrical
+gravity roller conveyor,electrical
+powered roller conveyor,electrical
+belt conveyor,electrical
+chain conveyor,electrical
+slat conveyor,electrical
+apron conveyor,electrical
+flight conveyor,electrical
+scraper conveyor,electrical
+drag conveyor,electrical
+en masse conveyor,electrical
+bucket elevator,electrical
+screw conveyor,electrical
+pneumatic conveyor,electrical
+vacuum conveyor,electrical
+aero mechanical conveyor,electrical
+flexible screw conveyor,electrical
+vibratory conveyor,electrical
+magnetic conveyor,electrical
+overhead conveyor,electrical
+monorail conveyor,electrical
+power and free conveyor,electrical
+skid conveyor,electrical
+tow conveyor,electrical
+cart on track conveyor,electrical
+vertical conveyor,electrical
+spiral conveyor,electrical
+inclined conveyor,electrical
+decline conveyor,electrical
+turntable conveyor,electrical
+transfer conveyor,electrical
+accumulation conveyor,electrical
+sortation conveyor,electrical
+merge conveyor,electrical
+divert conveyor,electrical
+lane conveyor,electrical
+weigh conveyor,electrical
+count conveyor,electrical
+reject conveyor,electrical
+packaging conveyor,electrical
+case conveyor,electrical
+pallet conveyor,electrical
+shrink wrap conveyor,electrical
+stretch wrap conveyor,electrical
+label conveyor,electrical
+print conveyor,electrical
+inspection conveyor,electrical
+metal detector conveyor,electrical
+xray conveyor,electrical
+checkweigher conveyor,electrical
+vision system conveyor,electrical
+robot conveyor,electrical
+agv conveyor,electrical
+asrs conveyor,electrical
+carousel conveyor,electrical
+vertical lift module,electrical
+horizontal carousel,electrical
+mini load asrs,electrical
+unit load asrs,electrical
+deep lane asrs,electrical
+shuttle asrs,electrical
+crane asrs,electrical
+stacker crane,electrical
+order picker,electrical
+turret truck,electrical
+narrow aisle truck,electrical
+very narrow aisle,electrical
+articulated forklift,electrical
+side loader forklift,electrical
+rough terrain forklift,electrical
+container handler,electrical
+reach stacker,electrical
+straddle carrier,electrical
+top handler,electrical
+empty container handler,electrical
+yard truck,electrical
+terminal tractor,electrical
+tow tug,electrical
+burden carrier,electrical
+walkie stacker,electrical
+pallet truck,electrical
+walkie rider,electrical
+order picker truck,electrical
+stock picker,electrical
+man up order picker,electrical
+low level order picker,electrical
+high level order picker,electrical
+very high level,electrical
+turret order picker,electrical
+swing mast order picker,electrical
+double deep reach,electrical
+drive in rack,electrical
+drive through rack,electrical
+push back rack,electrical
+gravity flow rack,electrical
+pallet flow rack,electrical
+fifo flow rack,electrical
+lifo flow rack,electrical
+mobile rack,electrical
+cantilever rack,electrical
+carton flow rack,electrical
+boltless shelving,electrical
+industrial shelving,electrical
+heavy duty shelving,electrical
+medium duty shelving,electrical
+light duty shelving,electrical
+wire shelving,electrical
+plastic shelving,electrical
+steel shelving,electrical
+aluminum shelving,electrical
+adjustable shelving,electrical
+fixed shelving,electrical
+slotted angle shelving,electrical
+rivet shelving,electrical
+teardrop pallet rack,electrical
+structural pallet rack,electrical
+roll formed pallet rack,electrical
+clip on pallet rack,electrical
+welded pallet rack,electrical
+bolted pallet rack,electrical
+selective pallet rack,electrical
+double deep pallet rack,electrical
+narrow aisle pallet rack,electrical
+very narrow aisle pallet rack,electrical
+wide aisle pallet rack,electrical
+drive in pallet rack,electrical
+drive through pallet rack,electrical
+push back pallet rack,electrical
+pallet flow rack,electrical
+gravity roller conveyor,electrical
+powered roller conveyor,electrical
+belt conveyor,electrical
+chain conveyor,electrical
+slat conveyor,electrical
+apron conveyor,electrical
+flight conveyor,electrical
+scraper conveyor,electrical
+drag conveyor,electrical
+en masse conveyor,electrical
+bucket elevator,electrical
+screw conveyor,electrical
+pneumatic conveyor,electrical
+vacuum conveyor,electrical
+aero mechanical conveyor,electrical
+flexible screw conveyor,electrical
+vibratory conveyor,electrical
+magnetic conveyor,electrical
+overhead conveyor,electrical
+monorail conveyor,electrical
+power and free conveyor,electrical
+skid conveyor,electrical
+tow conveyor,electrical
+cart on track conveyor,electrical
+vertical conveyor,electrical
+spiral conveyor,electrical
+inclined conveyor,electrical
+decline conveyor,electrical
+turntable conveyor,electrical
+transfer conveyor,electrical
+accumulation conveyor,electrical
+sort

@@ -1,0 +1,4 @@
+service_id,customer_name,customer_phone,service_address,requested_service,assigned_technician_id,scheduled_date,status,customer_rating,customer_review
+SRV_001,Mr. Vikas Mehta,+91 9000012345,"201, Sunshine Apartments, Kharadi, Pune",Smart Meter Installation,TECH001,2025-02-10,Scheduled,,
+SRV_002,Ms. Priya Sharma,+91 9111123456,"45, Green Valley Society, Hinjewadi, Pune",Fiber Internet Installation,TECH002,2025-02-12,Completed,4,"Good service, but slightly delayed"
+SRV_003,Mr. Rajesh Iyer,+91 9222234567,"78, Royal Homes, Wakad, Pune",Transformer Inspection,TECH001,2025-02-15,In Progress,,
